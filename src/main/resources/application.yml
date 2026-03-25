@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: evote
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vote
+    username: postgres
+    password: "1234"
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: ${GOOGLE_CLIENT_ID}
+            client-secret: ${GOOGLE_CLIENT_SECRET}
+            scope:
+              - email
+              - profile
+
+server:
+  port: 8070 # 프론트는 3000, 백엔드는 8070 포트 사용
+
+logging:
+  level:
+    com.company.evote: DEBUG

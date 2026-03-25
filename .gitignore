@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+bin/
+
+# 로그 파일
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# 환경 설정 (민감 정보)
+src/main/resources/application-secret.properties
+src/main/resources/application-prod.properties
